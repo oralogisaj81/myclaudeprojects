@@ -1,0 +1,42 @@
+:root {
+  --text: #4b5160;
+  --text-h: #12141c;
+  --bg: #f6f7fb;
+  --surface: #ffffff;
+  --border: #e2e5ec;
+  --accent: #2f6fed;
+  --accent-hover: #1f5bd6;
+  --danger: #e0453f;
+  --danger-bg: #fdecea;
+  --success: #2ba86f;
+  --shadow: rgba(20, 24, 40, 0.06) 0 1px 3px, rgba(20, 24, 40, 0.04) 0 1px 2px;
+
+  --sans: system-ui, 'Segoe UI', Roboto, sans-serif;
+
+  font: 16px/1.5 var(--sans);
+  color-scheme: light;
+  color: var(--text);
+  background: var(--bg);
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+}
+
+h1, h2, h3 {
+  font-family: var(--sans);
+  font-weight: 600;
+  color: var(--text-h);
+}
+
+button, input, select, textarea {
+  font: inherit;
+}
