@@ -1,0 +1,17 @@
+services:
+  - name: courtside
+    type: web
+    runtime: node
+    plan: free
+    region: oregon
+    rootDir: tennis-court-booking
+    buildCommand: npm install && npm run build
+    startCommand: npm start
+    healthCheckPath: /api/courts
+    envVars:
+      - key: DATABASE_URL
+        sync: false
+      - key: BETTER_AUTH_SECRET
+        generateValue: true
+      - key: BETTER_AUTH_URL
+        sync: false
