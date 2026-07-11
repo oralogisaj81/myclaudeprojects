@@ -26,8 +26,6 @@ services:
     startCommand: npm start
     healthCheckPath: /api/doctors
     envVars:
-      - key: NODE_ENV
-        value: production
       - key: DATABASE_URL
         sync: false
       - key: BETTER_AUTH_SECRET
