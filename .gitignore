@@ -41,6 +41,11 @@ dist-ssr
 *.local
 .env
 
+# ShopEase (Spring Boot) backend
+ecommerce-app/backend/target
+ecommerce-app/backend/src/main/resources/application-local.properties
+ecommerce-app/node
+
 # Editor directories and files
 .vscode/*
 !.vscode/extensions.json

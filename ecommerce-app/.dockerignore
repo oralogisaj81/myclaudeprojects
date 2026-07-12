@@ -1,0 +1,7 @@
+node_modules
+dist
+node
+backend/target
+backend/src/main/resources/application-local.properties
+.git
+.DS_Store
